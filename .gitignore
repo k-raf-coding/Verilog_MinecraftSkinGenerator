@@ -1,0 +1,23 @@
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.qws
+*.wlf
+transcript
+*.bak
+
+# Quartus build leftovers
+*.rpt
+*.summary
+*.smsg
+*.cnx
+*.cnxerr
+*.qdf
+greybox_tmp/
+qmegawiz_errors_log.txt
+c5_pin_model_dump.txt
+# ModelSim
+*.vstf
+modelsim.ini
