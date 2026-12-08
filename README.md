@@ -1,4 +1,5 @@
 # FPGA Minecraft Skin Generator
+<img width="1400" height="793" alt="demo" src="https://github.com/user-attachments/assets/235cd25c-f777-4df3-82d7-f6151a9db9fa" />
 
 A Minecraft skin editor built entirely in Verilog on the **DE1-SoC FPGA**. Paint all 36 faces of a 64×64 Minecraft skin in 512 colours with a PS/2 mouse, on a 160×120 VGA display, with a live preview of the character that updates after every edit. No soft processor and no software: every part of it, from reading the mouse to drawing the pixels, is digital hardware.
 
